@@ -1,0 +1,408 @@
+/* CVLADEBIS CINADAMZADEBA */
+:root {
+    --paper: #f2eee2;      /* Fenis feria */
+    --ink: #292b1d;        /* Tekstis feria */
+    --green: #d6d482;      /* Akcentis feria */
+    --line: rgba(41,43,29,.35);
+    --sans: 'DM Sans',Arial,sans-serif; /* Ziriti shriftebi */
+    --serif: 'Playfair Display',Georgia,serif /* Kurvivi shriftebi */
+}
+
+/* GLOBALURI RESETI */
+* {
+    box-sizing: border-box /* Atstalvis da charchoebis chartva elementis sigrdzeshi */
+}
+
+html {
+    scroll-behavior: smooth /* Gladki skroli */
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.55
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+/* HEADERIS STILI */
+.site-header {
+    height: 82px;
+    padding: 0 6.1%;
+    display: flex; /* Flexbox: elementebis gasworeba */
+    align-items: center; /* Vertikalur gasworeba */
+    justify-content: space-between; /* Logotipi Marcxniv, hamburgeri Marjav */
+    background: var(--paper)
+}
+
+.wordmark {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -.055em
+}
+
+.desktop-nav {
+    display: flex;
+    gap: 36px;
+    margin-left: auto;
+    margin-right: 54px;
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase
+}
+
+.desktop-nav a:hover {
+    opacity: .6 /* Gamtia shemdeg naklebi gamchqevadoba */
+}
+
+/* HAMBURGERI (ori xazit) */
+.menu-mark {
+    width: 48px;
+    display: grid;
+    gap: 8px
+}
+
+.menu-mark span {
+    height: 1px;
+    background: var(--ink);
+    width: 100%
+}
+
+/* HERO: PIRVELI EKRANI */
+.hero {
+    margin: 0 2.35%;
+    min-height: 700px;
+    padding: 68px 6% 42px;
+    border-radius: 12px;
+    background: var(--green);
+    position: relative;
+    display: grid; /* Grid: ori kolonka */
+    grid-template-columns: .9fr 1.1fr; /* Marcxeni .9, Marjvena 1.1 */
+    gap: 5%;
+    align-items: center;
+    overflow: hidden
+}
+
+/* DEDATMTAURI ZOMIS SATAURI */
+h1 {
+    font-size: clamp(76px,10vw,150px); /* Rezina shriftebi: minimum 76, idealuri 10vw, maqsimum 150 */
+    line-height: .82;
+    font-weight: 400;
+    letter-spacing: -.09em;
+    margin: 0 0 42px;
+    white-space: nowrap
+}
+
+h1 .by {
+    font-family: var(--serif);
+    font-size: .57em;
+    letter-spacing: -.1em;
+    font-weight: 500;
+    margin-right: -.1em
+}
+
+/* BUTONI */
+.button {
+    min-height: 50px;
+    padding: 0 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    font: 500 12px var(--sans);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    border: 1px solid var(--ink);
+    cursor: pointer;
+    transition: background .2s,color .2s /* Gladki gadasvla */
+}
+
+.button-dark {
+    background: var(--ink);
+    color: var(--paper)
+}
+
+.button-dark:hover {
+    background: transparent;
+    color: var(--ink)
+}
+
+/* FOTOS BLOKI */
+.hero-photo {
+    height: min(590px,67vw);
+    min-height: 440px;
+    position: relative;
+    border-radius: 8px;
+    background: #858969 url('...') center/cover no-repeat /* Suratis chasmis midgoma */
+}
+
+/* LICENSE BADGE */
+.license-badge {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 142px;
+    height: 142px;
+    background: var(--green);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center
+}
+
+/* SEQCIEBI */
+.intro {
+    padding-top: 150px;
+    padding-bottom: 140px
+}
+
+.eyebrow {
+    font-size: 9px;
+    letter-spacing: .18em;
+    font-weight: 600;
+    margin-bottom: 28px
+}
+
+.intro-row {
+    display: grid;
+    grid-template-columns: 1.2fr .65fr;
+    gap: 10%;
+    align-items: end;
+    margin-bottom: 60px
+}
+
+/* H2 SATAUREBI */
+h2 {
+    font-size: clamp(46px,6vw,82px);
+    line-height: .98;
+    font-weight: 400;
+    letter-spacing: -.07em;
+    margin: 0
+}
+
+h2 em {
+    font-family: var(--serif);
+    font-weight: 500;
+    letter-spacing: -.06em
+}
+
+/* WORK SEQIA */
+.work {
+    padding-top: 110px;
+    padding-bottom: 145px;
+    background: #e7e3d6
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 55px
+}
+
+/* PROEQTEBI GRID */
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 28px;
+    row-gap: 64px;
+    align-items: start
+}
+
+/* DIDI PROEQTI: IZRAVS 2 RIGS */
+.project-large {
+    grid-row: span 2 /* Ivevs 2 rows */
+}
+
+.project-image {
+    width: 100%;
+    background-position: center;
+    background-size: cover
+}
+
+.garden-one {
+    height: 690px;
+    background-image: url('...')
+}
+
+.garden-two {
+    height: 310px;
+    background-image: url('...')
+}
+
+.garden-three {
+    height: 310px;
+    background-image: url('...')
+}
+
+/* BUTTON OUTLINE */
+.button-outline {
+    margin-top: 60px;
+    background: transparent
+}
+
+.button-outline:hover {
+    background: var(--ink);
+    color: var(--paper)
+}
+
+/* SERVICES */
+.services {
+    padding-top: 135px;
+    padding-bottom: 145px;
+    background: var(--green);
+    display: grid;
+    grid-template-columns: .7fr 1fr;
+    column-gap: 10%;
+    align-items: start
+}
+
+.services > .eyebrow {
+    grid-column: 1/-1;
+    margin-bottom: 36px
+}
+
+/* SERVICE LIST */
+.service-list {
+    grid-column: 2;
+    grid-row: 2
+}
+
+.service-list article {
+    display: grid;
+    grid-template-columns: 34px 1fr 25px;
+    column-gap: 15px;
+    align-items: baseline;
+    padding: 22px 0;
+    border-top: 1px solid var(--line)
+}
+
+/* CONTACT */
+.contact {
+    padding-top: 145px;
+    padding-bottom: 150px;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 12%;
+    align-items: start
+}
+
+.contact-form {
+    padding-top: 4px;
+    display: grid;
+    gap: 22px
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px
+}
+
+.contact-form label {
+    display: grid;
+    gap: 8px;
+    font-size: 10px;
+    letter-spacing: .08em
+}
+
+/* INPUT EBIS STILI */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    padding: 10px 2px;
+    background: transparent;
+    color: var(--ink);
+    font: 14px var(--sans);
+    outline: none
+}
+
+/* FOOTER */
+.site-footer {
+    background: #292b1d;
+    color: var(--paper);
+    padding-top: 75px;
+    padding-bottom: 20px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr .7fr 1fr;
+    gap: 40px 7%;
+    font-size: 11px
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 9px
+}
+
+/* ADAPTIVOBA: PLANSHETI (max 850px) */
+@media(max-width:850px) {
+    .site-header {
+        height: 70px;
+        padding: 0 6%
+    }
+    .desktop-nav {
+        display: none /* VmalaqvT kompiuteris menus */
+    }
+    .hero {
+        display: flex;
+        flex-direction: column; /* Vertikaluri mimartuleba */
+        align-items: stretch;
+        gap: 16px
+    }
+    .hero h1 {
+        font-size: clamp(66px,15vw,106px)
+    }
+    .project-grid {
+        gap: 42px 18px
+    }
+    .services {
+        grid-template-columns: 1fr;
+        gap: 30px
+    }
+    .service-list {
+        grid-column: 1;
+        grid-row: auto
+    }
+    .contact {
+        grid-template-columns: 1fr;
+        gap: 45px
+    }
+    .site-footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 38px 9%
+    }
+}
+
+/* ADAPTIVOBA: MOBILI (max 520px) */
+@media(max-width:520px) {
+    body {
+        font-size: 14px
+    }
+    .hero h1 {
+        font-size: clamp(57px,14.5vw,82px)
+    }
+    .project-grid {
+        grid-template-columns: 1fr; /* 1 kolonka */
+    }
+    .project-large {
+        grid-row: auto /* Asrulebs span 2 */
+    }
+    .site-footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 7%
+    }
+}
