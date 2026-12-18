@@ -6,6 +6,8 @@ A static website built from scratch with HTML and CSS and deployed on GitHub Pag
 
 [Open the site](https://giorgigogiashvili5.github.io/exam-step/)
 
+[![QR](https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://giorgigogiashvili5.github.io/exam-step/)](https://giorgigogiashvili5.github.io/exam-step/)
+
 ## 🖼 Preview
 
 ![Home page](screenshots/home.png)
