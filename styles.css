@@ -85,11 +85,12 @@ p {
 }
 
 .hero {
-    margin: 0 2.35%;
+    margin: 0 2.35% 40px;
     min-height: 700px;
     padding: 68px 6% 42px;
     border-radius: 12px;
     background: var(--green);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     position: relative;
     display: grid;
     grid-template-columns: .9fr 1.1fr;
@@ -318,7 +319,7 @@ h2 em {
 .services {
     padding-top: 135px;
     padding-bottom: 145px;
-    background: var(--green);
+    background: var(--paper);
     display: grid;
     grid-template-columns: .7fr 1fr;
     column-gap: 10%;
